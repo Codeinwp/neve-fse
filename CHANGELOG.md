@@ -1,3 +1,8 @@
+##### [Version 1.1.10](https://github.com/Codeinwp/neve-fse/compare/v1.1.9...v1.1.10) (2026-12-09)
+
+- Fixed the FSE Design Pack notice not appearing after inserting patterns
+- Updated dependencies
+
 ##### [Version 1.1.9](https://github.com/Codeinwp/neve-fse/compare/v1.1.8...v1.1.9) (2026-11-04)
 
 - Updated dependencies
